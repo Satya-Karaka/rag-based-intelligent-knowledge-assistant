@@ -6,6 +6,10 @@
 
 A company knowledge assistant with a FastAPI API and a responsive browser frontend. Ask questions, inspect source documents, search the knowledge library, and revisit or export conversations.
 
+## Application Screenshot
+
+![TechNova AI Home Page](Screenshots/technova-home.png)
+
 ## Run locally
 
 Requires Python 3.12 (recommended; core application also supports 3.11+).
