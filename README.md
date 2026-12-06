@@ -1,4 +1,8 @@
-# TechNova AI
+<<<<<<< HEAD
+# RAG-Based Intelligent Knowledge Assistant with Hybrid Retrieval and Evidence Verification
+
+### TechNova AI
+
 
 A company knowledge assistant with a FastAPI API and a responsive browser frontend. Ask questions, inspect source documents, search the knowledge library, and revisit or export conversations.
 
@@ -70,3 +74,7 @@ Tests exercise the real corpus and API, access filtering, authentication, empty 
 - `app/ingestion`, `app/retrieval`, `app/query`, `app/generation`, `app/graph`, `app/evaluation`: original RAG components.
 - `frontend/`: browser application; centralized API calls, accessible dialogs, responsive layout, and safe text rendering.
 - `tests/`: deterministic API and access tests; no provider key required.
+=======
+# rag-based-intelligent-knowledge-assistant
+RAG-Based Intelligent Knowledge Assistant with Hybrid Retrieval and Evidence Verification
+>>>>>>> 428f8fd07b4a8a1b9975e89c8037af03ee8fe7da
